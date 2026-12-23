@@ -20,10 +20,26 @@
     #hinh { display: block; margin: 0 auto; width: min(98vw, 720px, 70vh); aspect-ratio: 1; }
     h1 { margin: 10px 0; font-size: clamp(28px, 7vw, 44px); color: #ffd86b;
          text-shadow: 0 0 18px rgba(255,216,107,.6); }
+    #cauloiChua {
+      max-width: 1200px;
+      margin: 12px auto 4px;
+      padding: 0 10px;
+      font: italic clamp(19px, 4.5vw, 26px)/1.5 Georgia, serif;
+      color: #ffcc4c;
+      text-shadow: 0 0 12px rgba(255, 216, 107, 0.35);
+      text-wrap: balance;
+    }
+
+    #tentacgia {
+      margin-bottom: 14px;
+      font: 15px Georgia, serif;
+      letter-spacing: 1px;
+      color: #ffd86b;
+    }
     button { padding: 12px 30px; font: 17px Georgia, serif; border: 1px solid #ffd86b;
              border-radius: 30px; background: #8e1b1b; color: #fff; cursor: pointer; }
-    #loichuc { display: none; max-width: 520px; margin: 8px auto 0; line-height: 1.8;
-               font-size: 18px; animation: hien 2s ease; }
+    #loichuc { display: none; max-width: 620px; margin: 8px auto 0; line-height: 1.8;
+               font-size: 20px; animation: hien 2s ease; }
     @keyframes hien { from { opacity: 0; transform: translateY(20px); } }
   </style>
 </head>
@@ -32,7 +48,9 @@
   <main>
     <canvas id="hinh" width="800" height="800"></canvas>
     <h1>Merry Christmas</h1>
-    <button id="nutQua">🎁 Bạn hãy mở lời chúc ở đây nhé!!!</button>
+    <p id="cauloiChua">"Ngôi Lời đã trở nên người phàm và cư ngụ giữa chúng ta"</p>
+    <p id="tentacgia">[Ga 1,14]</p>
+    <button id="nutQua">🎁 Mở lời chúc</button>
     <p id="loichuc"></p>
   </main>
  
